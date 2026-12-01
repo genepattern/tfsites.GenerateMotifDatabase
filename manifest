@@ -118,4 +118,4 @@ src.repo=https://github.com/genepattern/tfsites.GenerateMotifDatabase
 taskDoc=
 taskType=Transcription factor analysis
 userid=ted
-version=Updated to new smaller docker container, crystallography code removed.
+version=Updated to tfsites docker container v20.1.
