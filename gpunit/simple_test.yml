@@ -12,7 +12,7 @@ module: tfsites.GenerateMotifDatabase
 params:
     PFM.input.file: "data/02-input_JASPAR2024-CORE-vertebrates-redundant-pfms-jaspar.txt" 
     filter.keywords: "data/02-input_keywords-list=ETS,ETV,GABP,FLI,SPI.tsv"
-    background.frequencies:  0.25,0.25,0.25,0.25 
+    background.nucleotide.frequencies: 0.25,0.25,0.25,0.25
     use.pseudocounts.to.calculate.score: FALSE
 assertions:
     jobStatus: success
